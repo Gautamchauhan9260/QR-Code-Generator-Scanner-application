@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+
+# Local application data and diagnostics
+qr_history.db
+database.db
+app-output.log
+app-error.log
+
+# Local verification artifacts
+test_qr.png
+verification.png
+test_database.db
+test_history.csv
+Qr Generator.txt
+
+# Machine-specific fallback runtime
+.runtime/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
